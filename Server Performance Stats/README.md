@@ -2,6 +2,10 @@
 
 `server-stats.sh` is a single bash script that reports basic performance stats for a Linux server. It has no dependencies beyond standard tools (`bash`, `ps`, `df`, `awk`, `sort`) and reads from `/proc`.
 
+Project URL: https://github.com/proof001/devops-lab/tree/e516beefee31e125e1f06f5e837dc3bcf7ceb16f/Server%20Performance%20Stats
+
+Project brief: https://roadmap.sh/projects/server-stats
+
 ## Stats reported
 
 | Section | Details |
